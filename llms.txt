@@ -1,0 +1,16 @@
+# xunzhaogangwan
+
+> Solo indie developer making Godot 4 games and game assets: rigged & animated 3D chibi character packs (GLB), a Godot 4 shader pack, PSX-style assets, and short horror/xianxia games.
+
+## Products
+- [Chibi Fantasy RPG Heroes](https://xunzhaogangwan.itch.io/chibi-fantasy-rpg-heroes-3d-glb): 6 rigged chibi RPG classes, 42 in-place clips, 7 modular weapons, GLB, Godot 4 verified. $7.99.
+- [Chibi Eastern Fighters](https://xunzhaogangwan.itch.io/chibi-eastern-fighters): 4 rigged chibi wuxia/xianxia fighters, 38 clips, 4 swords, GLB. $5.99.
+- [Godot 4 Shader Vault](https://xunzhaogangwan.itch.io): Godot 4 shaders with docs and demo; free 5-shader Lite.
+- [WAVE BACK](https://xunzhaogangwan.itch.io/wave-back): PSX psychological horror, browser-playable.
+
+## Facts
+- GLB only, no FBX. Godot 4/Blender native; Unity needs glTF importer.
+- In-place animations, no root motion, mitten hands, no IK.
+- AI use disclosed; meshes manually cleaned, rigged, textured.
+- Commercial use allowed under purchased tier; no raw-file resale.
+- Commissions: Godot 4 shaders/VFX, PSX props, rigged chibi characters.
