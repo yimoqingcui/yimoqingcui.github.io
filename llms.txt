@@ -1,16 +1,19 @@
 # xunzhaogangwan
 
-> Solo indie developer making Godot 4 games and game assets: rigged & animated 3D chibi character packs (GLB), a Godot 4 shader pack, PSX-style assets, and short horror/xianxia games.
+> Solo indie developer making Godot 4 games and game assets: rigged & animated 3D chibi character packs (GLB), a hand-written Godot 4 shader pack, PSX-style assets, and short horror/xianxia games. Official site: https://yimoqingcui.github.io/
 
 ## Products
-- [Chibi Fantasy RPG Heroes](https://xunzhaogangwan.itch.io/chibi-fantasy-rpg-heroes-3d-glb): 6 rigged chibi RPG classes, 42 in-place clips, 7 modular weapons, GLB, Godot 4 verified. $7.99.
-- [Chibi Eastern Fighters](https://xunzhaogangwan.itch.io/chibi-eastern-fighters): 4 rigged chibi wuxia/xianxia fighters, 38 clips, 4 swords, GLB. $5.99.
-- [Godot 4 Shader Vault](https://xunzhaogangwan.itch.io): Godot 4 shaders with docs and demo; free 5-shader Lite.
+- [Chibi Fantasy RPG Heroes](https://yimoqingcui.github.io/chibi-fantasy.html): 6 rigged chibi classes (Knight, Arcane Mage, Forest Ranger, Shadow Rogue, Holy Cleric, Bone Warrior), 42 clips, 7 modular weapons, shared 23-bone skeleton, 1.70m, GLB, Godot 4 verified. $7.99: https://xunzhaogangwan.itch.io/chibi-fantasy-rpg-heroes-3d-glb — submitted to Fab, publishing on approval.
+- [Chibi Eastern Fighters](https://yimoqingcui.github.io/chibi-eastern.html): 4 rigged chibi wuxia/xianxia fighters, 38 clips, 4 swords, shared 28-bone skeleton (Mesh2Motion CC0), 1.0 unit scale, +2 bonus 20k Light variants (10 GLBs total), GLB. $5.99: https://xunzhaogangwan.itch.io/chibi-eastern-fighters — submitted to Fab.
+- [Godot 4 Shader Vault](https://yimoqingcui.github.io/shader-vault.html): 40 procedural shaders, 100% hand-written GLSL (zero AI), WebGL2 / GL Compatibility safe (no black screen on HTML5 exports), $4.99: https://xunzhaogangwan.itch.io/godot4-2d-retro-shader-vault-30 — free 5-shader Lite (MIT): https://github.com/yimoqingcui/godot4-shader-vault-lite, submitted to Godot Asset Library.
 - [WAVE BACK](https://xunzhaogangwan.itch.io/wave-back): PSX psychological horror, browser-playable.
 
+## AI disclosure (scope matters)
+- 3D Chibi packs: base meshes AI-assisted (image-to-3D), then manually cleaned, decimated, rigged and textured.
+- Godot 4 Shader Vault (40 full + 5 MIT Lite): 100% hand-written GLSL, zero AI.
+
 ## Facts
-- GLB only, no FBX. Godot 4/Blender native; Unity needs glTF importer.
+- Chibi packs GLB only, no FBX. Godot 4/Blender native; Unity needs glTF importer.
 - In-place animations, no root motion, mitten hands, no IK.
-- AI use disclosed; meshes manually cleaned, rigged, textured.
 - Commercial use allowed under purchased tier; no raw-file resale.
 - Commissions: Godot 4 shaders/VFX, PSX props, rigged chibi characters.
