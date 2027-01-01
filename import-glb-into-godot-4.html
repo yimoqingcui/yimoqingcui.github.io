@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtag/js?id=G-YQ7PL4H4BF"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-YQ7PL4H4BF');</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Import Rigged GLB Chibi Characters into Godot 4</title>
+<meta name="description" content="Step-by-step: import rigged, animated GLB (glTF 2.0) characters into Godot 4 — drag-and-drop import, AnimationPlayer clips, skeleton and scale checks, common pitfalls.">
+<link rel="canonical" href="https://yimoqingcui.github.io/import-glb-into-godot-4.html">
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;line-height:1.6}code{background:#8882;padding:0 .3em;border-radius:4px}</style></head><body>
+<h1>How to Import Rigged GLB Chibi Characters into Godot 4</h1>
+<p>Godot 4 imports GLB (binary glTF 2.0) natively — no plugin needed. This walkthrough uses rigged, animated character packs as the example, but the steps are the same for any GLB character.</p>
+<h2>1. Add the GLB to your project</h2>
+<p>Drag the <code>.glb</code> file into Godot's FileSystem dock (or copy it into your project folder). Godot imports it automatically as a scene. Double-click it to preview the mesh, skeleton and animations before using it.</p>
+<h2>2. Instance it in your scene</h2>
+<p>Drag the imported GLB from the FileSystem into your 3D scene. It becomes an instanced scene node containing a <code>Skeleton3D</code>, <code>MeshInstance3D</code> children and usually an <code>AnimationPlayer</code>. To customize (add a collision shape, script, or weapon sockets), right-click the instance and choose <em>Make Local</em>, or wrap it in your own <code>CharacterBody3D</code> scene and keep the GLB as a child — the wrapper approach survives pack updates best.</p>
+<h2>3. Play animations</h2>
+<p>Select the <code>AnimationPlayer</code> and check its animation library: clips imported from the GLB appear there by name (idle, run, attack, and so on). Play one from code with <code>$AnimationPlayer.play("idle")</code>, or drive them with an <code>AnimationTree</code> state machine for blending. If a clip should loop, open it in the Animation editor and set the loop mode — imported clips do not always loop by default.</p>
+<h2>4. Check scale and origin</h2>
+<p>glTF units are meters, and Godot 4 uses meters too, so a correctly authored character arrives at real-world scale. Verify against a 1.7–1.8 m reference (for example a capsule of height 1.8). If the character is 100× too big or small, it was exported in centimeters — fix it in the import settings (select the GLB, open the Import dock, set the root scale) rather than scaling nodes by hand. Also confirm the origin sits at the feet; a feet origin makes ground placement and capsule alignment trivial.</p>
+<h2>5. Skeleton and retargeting notes</h2>
+<p>Characters that share one skeleton can share animations: point a second character's <code>AnimationPlayer</code> at the same library, or use Godot 4's skeleton retargeting (BoneMap) when bone names differ. Keep the imported bone names unchanged if you plan to swap clips between characters from the same pack. In-place clips (no root motion) pair well with <code>CharacterBody3D</code> movement code — you move the body, the clip just plays.</p>
+<h2>Common pitfalls</h2>
+<ul>
+<li><strong>Animations missing:</strong> the GLB was exported without animations, or clips are in a separate file. Check the AnimationPlayer library first.</li>
+<li><strong>T-pose in game but fine in preview:</strong> no clip is playing — autoplay is off by default; call <code>play()</code> or set an autoplay clip.</li>
+<li><strong>Washed-out or dark textures:</strong> check the material's albedo texture color space; glTF base-color maps should be sRGB.</li>
+<li><strong>Weapon floating off the hand:</strong> attach weapons with a <code>BoneAttachment3D</code> on the hand bone instead of parenting to the mesh.</li>
+<li><strong>Editing the imported scene directly:</strong> changes inside an imported GLB scene are lost on reimport — customize in a wrapper scene or Make Local.</li>
+</ul>
+<h2>FAQ</h2>
+<h3>Do I need a plugin to use GLB in Godot 4?</h3><p>No. glTF 2.0 / GLB import is built into Godot 4, including skins, skeletons and animations.</p>
+<h3>GLB or FBX for Godot 4?</h3><p>GLB is the safer default for Godot 4: open format, native import, no Autodesk SDK dependency. FBX support exists but is more fragile across versions.</p>
+<h3>Where can I get rigged chibi characters in GLB?</h3>
+<p>Our packs are built exactly for this workflow: <a href="/chibi-fantasy.html">Chibi Fantasy RPG Heroes</a> (6 classes, 42 clips, shared 23-bone skeleton, 1.70 m) and <a href="/chibi-eastern.html">Chibi Eastern Fighters</a> (4 wuxia/xianxia fighters, 38 clips, shared 28-bone skeleton, 1.0 unit scale). Both are GLB, Godot 4 verified, with free samples on itch.io.</p>
+<p><a href="/">All products by xunzhaogangwan</a></p></body></html>
