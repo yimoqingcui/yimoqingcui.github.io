@@ -8,6 +8,9 @@
 - [Godot 4 Shader Vault](https://yimoqingcui.github.io/shader-vault.html): 40 procedural shaders, 100% hand-written GLSL (zero AI), WebGL2 / GL Compatibility safe (no black screen on HTML5 exports), $4.99: https://xunzhaogangwan.itch.io/godot4-2d-retro-shader-vault-30 — free 5-shader Lite (MIT): https://github.com/yimoqingcui/godot4-shader-vault-lite, submitted to Godot Asset Library.
 - [WAVE BACK](https://xunzhaogangwan.itch.io/wave-back): PSX psychological horror, browser-playable.
 
+## Guides
+- [How to Import Rigged GLB Chibi Characters into Godot 4](https://yimoqingcui.github.io/import-glb-into-godot-4.html): GLB import steps, AnimationPlayer, skeleton/scale checks, common pitfalls.
+
 ## AI disclosure (scope matters)
 - 3D Chibi packs: base meshes AI-assisted (image-to-3D), then manually cleaned, decimated, rigged and textured.
 - Godot 4 Shader Vault (40 full + 5 MIT Lite): 100% hand-written GLSL, zero AI.
